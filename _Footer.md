@@ -1,0 +1,1 @@
+Lodestar is licensed under [GPL-3.0](https://github.com/Co2Noss/Lodestar/blob/main/LICENSE). Talk on [Discord](https://discord.gg/a7hrHavcwq) or file an [issue](https://github.com/Co2Noss/Lodestar/issues).
