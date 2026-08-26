@@ -1,6 +1,6 @@
 # Ranking
 
-Recommendations are scored against the goals you chose on first login, which [[Settings]] can change at any time, then grouped by where the work happens: Great Vault, Professions, Mounts, Reputation, Solo content, Questing.
+Recommendations are scored against the goals you chose on first login, which [[Settings]] can change at any time, then grouped by where the work happens: Great Vault, Professions, Mounts, Reputation, Solo content, Questing, PvP, Housing.
 
 Only categories with work appear as tabs. The last tab on each page is remembered.
 
@@ -15,6 +15,9 @@ Missing them costs something this week:
 - An unclaimed Great Vault
 - A stalled campaign
 - An active Prey hunt
+- Weekly Conquest
+- Neighborhood initiatives
+- Housing weeklies already in the log (Housewarming and the like)
 
 Important quests in the log (including Prey and Voidcore unlocks) rank with the campaign.
 
@@ -22,6 +25,7 @@ Important quests in the log (including Prey and Voidcore unlocks) rank with the 
 
 - Gathering
 - Unfinished secondary professions
+- Claiming a house the client has not recorded yet
 
 ## Low
 

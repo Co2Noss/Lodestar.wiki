@@ -1,5 +1,7 @@
 # Great Vault
 
+Great Vault waits until you are at the expansion cap (90 in Midnight, or whatever `GetMaxLevelForPlayerExpansion` reports). Below that, Lodestar ranks **Level to 90** instead: play what you enjoy, and train professions along the way if you want them. Bountiful delves stay quiet too; they exist to fill the World Vault.
+
 Slots report a real difficulty or tier, never a raw difficulty ID. Upgrade effort is counted from the runs and boss kills you have actually banked this week, so "complete 4 delves at Tier 8 or higher" reflects what is left rather than a guess.
 
 A slot is only called maxed when it reaches the tier cap in `LS.tierCaps` or the highest tier you have personally cleared.

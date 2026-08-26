@@ -4,9 +4,17 @@
 
 Every goal starts off. Pick at least one on the welcome page or in Settings → Goals. A goal that is off is hidden on purpose. See [[Getting Started]].
 
+## Why is PvP quiet?
+
+Turn the PvP goal on. Weekly Conquest ranks only while the client still reports unfinished progress this week, and only at the expansion cap. Honor and ratings live on the dashboard tile. See [[PvP]].
+
+## Why is Housing quiet?
+
+Turn the Housing goal on. A missing house ranks at the expansion cap when the client reports none. Neighborhood initiatives rank only while contribution is still unfinished. Housing weeklies rank only when they are already in the log. Lodestar does not invent a housing circuit. See [[Housing]].
+
 ## Why is gold quiet?
 
-Prices come from TradeSkillMaster, Auctionator, or RECrystallize. Lodestar does not invent an auction house. If none of those is loaded, or the source you picked in Settings is not, gold stays off the plan. See [[Gold Making]].
+Prices come from TradeSkillMaster, Auctionator, or RECrystallize. Lodestar does not invent an auction house. If none of those is loaded, or the source you picked in Settings → Optional Addons is not, gold stays off the plan. See [[Gold Making]].
 
 ## Why are there no rares?
 
@@ -15,6 +23,10 @@ HandyNotes by itself has no coordinates. You need a notes pack (Midnight, Silver
 ## Why did it ask me to check the map?
 
 Questing does not invent a circuit. If the log is empty and no campaign or important work is waiting, that is the honest next step. See [[Questing]].
+
+## Why is the Great Vault quiet?
+
+It waits until you are at the expansion cap (90 in Midnight). Until then the plan is to level and enjoy the game. Professions still rank if that goal is on. See [[Great Vault]].
 
 ## Where did Great Vault and Professions go in the menu?
 

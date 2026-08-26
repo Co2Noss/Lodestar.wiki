@@ -8,7 +8,7 @@ Lodestar is a decision engine for World of Warcraft. Blizzard shows you everythi
 
 On first login it asks what you care about. Nothing is assumed. A goal that is off is hidden on purpose, so it will not silently drop recommendations you never chose to ignore.
 
-**Current release:** [v1.4.0](https://github.com/Co2Noss/Lodestar/releases/tag/v1.4.0)
+**Current release:** [v1.5.0](https://github.com/Co2Noss/Lodestar/releases/tag/v1.5.0)
 
 ## Start here
 
@@ -23,13 +23,15 @@ On first login it asks what you care about. Nothing is assumed. A goal that is o
 - [[Great Vault]] — slots, keys, bountiful delves
 - [[Questing]] — campaign, important quests, the log
 - [[Prey Hunts]] — a goal that fills the World Vault
+- [[PvP]] — weekly Conquest, plus a dashboard tile for honor and ratings
+- [[Housing]] — a house, neighborhood initiatives, and housing weeklies already in the log
 - [[Professions]] — knowledge, treasures, catch-up
 - [[Mounts]] · [[Reputation]] · [[Gold Making]]
 
 ## The window
 
 - [[Compact Mode]] — tracked work in a small always-on frame
-- [[Settings]] — goals, looks, compact, layout
+- [[Settings]] — goals, optional addons, looks, compact, layout
 - [[Waypoints]] — TomTom or the client's map pin
 - [[Commands]] — `/ls`, debug, reset
 

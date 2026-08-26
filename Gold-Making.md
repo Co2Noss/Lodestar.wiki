@@ -4,7 +4,7 @@ The Gold making goal ranks gathering you have trained, cloth from humanoids, and
 
 Herbalism, Mining and Skinning each get Midnight and Khaz Algar loops. Tailors get Midnight and Khaz Algar cloth; anyone can farm older cloth such as Frostweave and Netherweave.
 
-Prices come from **TradeSkillMaster**, **Auctionator**, or **RECrystallize**. Lodestar does not invent an auction house. Settings → Goals lets you pick the source: Auto uses the first of those addons that is loaded. If none is loaded, or the one you picked is not, Lodestar stays quiet about gold.
+Prices come from **TradeSkillMaster**, **Auctionator**, or **RECrystallize**. Lodestar does not invent an auction house. Settings → Optional Addons lets you pick the source: Auto uses the first of those addons that is loaded. If none is loaded, or the one you picked is not, Lodestar stays quiet about gold.
 
 The farm list lives in `Gold.lua`. It is the collector circuit, not every node in the game.
 

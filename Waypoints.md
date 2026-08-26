@@ -1,6 +1,6 @@
 # Waypoints
 
-Treasure recommendations that have a known location get a **Waypoint** button. Settings → Goals chooses:
+Treasure recommendations that have a known location get a **Waypoint** button. Settings → Optional Addons chooses:
 
 - **Auto** (default) — pins every remaining pickup in [TomTom](https://www.curseforge.com/wow/addons/tomtom) when it is loaded and points the arrow at the closest. Without TomTom, the client's single map pin is used.
 - **TomTom** — always TomTom when it is loaded.

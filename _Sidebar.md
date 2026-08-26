@@ -9,6 +9,8 @@
 - [[Great Vault]]
 - [[Questing]]
 - [[Prey Hunts]]
+- [[PvP]]
+- [[Housing]]
 - [[Professions]]
 - [[Mounts]]
 - [[Reputation]]

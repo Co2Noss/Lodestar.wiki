@@ -18,6 +18,8 @@ The reason it asks instead of guessing: a goal that is off silently removes reco
 
 Existing installs are left alone. Goals you already chose count as an answer, so the welcome page never interrupts an upgrade.
 
+After you pick goals, a short tip tour walks to each feature and highlights it. **Next** is the next tip. **Skip** hides the rest. Returning players only see tips for features added since they last played. [[Settings]] → Changelog has the last five versions.
+
 ## Goals
 
 Pick anything that applies:
@@ -25,6 +27,8 @@ Pick anything that applies:
 - Great Vault & endgame
 - Solo content
 - Prey hunts
+- PvP
+- Housing
 - Professions
 - Mounts
 - Reputation
