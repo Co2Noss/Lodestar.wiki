@@ -30,4 +30,4 @@ Players can still drag and resize. Tiles cannot overlap.
 
 ## Availability
 
-Gold farms and rares stay off the add list until their addon is actually there. Mythic+, Warband Gold, Currencies, PvP, Item Level, Housing, Calendar, Guild, and the journey tiles stay on the list and read the client when optional addons are missing. Use `available` the same way: return false until your data exists. Stay quiet rather than inventing prices, coordinates, or quest IDs.
+Rares stay off the add list until HandyNotes is actually there. Mythic+, Gold, Currencies, PvP, Item Level, Housing, Calendar, Guild, and the journey tiles stay on the list and read the client when optional addons are missing. Use `available` the same way: return false until your data exists. Stay quiet rather than inventing prices, coordinates, or quest IDs.

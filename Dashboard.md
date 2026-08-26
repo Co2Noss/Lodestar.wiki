@@ -25,10 +25,9 @@ icons. Click Done editing to see the data again. Built-in tiles:
 - Overview, Jump, Professions, Next
 - Great Vault, Tracked, Warband, Weekly reset
 - **WoW Token** — the price from `C_WowTokenPublic`, not an invented auction house. Letters show gold, silver, and copper. A trend only appears after Lodestar has seen more than one live price. In edit mode you can switch **Coin icons** / **Letters**, **Color**, **Separators**, and **Bars** / **Line**.
-- **Gold** — only if TSM, Auctionator, or RECrystallize is loaded and the Gold goal is on
 - **Rares** — only if HandyNotes is loaded (pins still need a notes pack)
 - **Mythic+** — the client's overall dungeon score (`C_ChallengeMode.GetOverallDungeonScore` / mythic rating), plus this season's dungeon maps with the highest key painted on each. Raider.IO colours the score and fills the player tooltip when it is loaded. Click the tile to open the client's Mythic+ Dungeons tab; click again to close it. Edit mode toggles Score and Dungeons.
-- **Warband Gold** — gold across characters Lodestar has seen, plus the warband bank when the client reports it. If TradeSkillMaster is loaded and has a gold log, the tile uses that instead and titles itself TSM Gold. Lodestar does not invent an auction house. Edit mode uses the same gold format controls as WoW Token.
+- **Gold** — gold across characters Lodestar has seen, plus the warband bank when the client reports it. Hover lists each character's share. Lodestar does not invent an auction house. Edit mode uses the same gold format controls as WoW Token.
 - **Currencies** — this expansion's currencies from the client's list by default, coloured by rarity. Edit mode toggles what to track (no live amounts on the tile until Done editing). Hover uses `SetCurrencyByID`, the same tooltip as the currency tab. Click opens that tab; click again closes it.
 - **PvP** — honor level plus seasonal ratings. Edit mode lists 2v2, 3v3, Shuffle, Blitz, and RBG so the Honor line cannot clip a bracket.
 - **Item Level** — equipped average and best-in-bags from the client, coloured by rarity. Each slot icon shows that piece's item level in its rarity colour, a red border when a permanent enchant is missing, and a yellow caution when the client reports an empty gem slot. Helm and rings take both; shoulder takes enchants; wrist takes sockets; back takes neither. A gemmed ring is not flagged for sockets. Missing flags are listed beside the gear so two on one piece never overlap. Hover a slot for that item's tooltip. Click opens the character panel; click again closes it. Edit mode toggles Bags, Slots, and Flags.
@@ -39,7 +38,7 @@ icons. Click Done editing to see the data again. Built-in tiles:
 
 Tiles fill the chrome they sit in. Hover a tile for a tooltip. Mythic+ uses your player tooltip (`RaiderIO.ShowProfile` or `SetUnit("player")`) and refreshes when you hold shift.
 
-Gold farms and rares stay out of the add list until their addon is loaded. Mythic+, Warband Gold, Currencies, PvP, Item Level, Housing, Calendar, Guild, and the journey tiles do not.
+Rares stay out of the add list until HandyNotes is loaded. Mythic+, Gold, Currencies, PvP, Item Level, Housing, Calendar, Guild, and the journey tiles do not.
 
 Great Vault still opens the client's chest; click Vault again to close it. Clicking vault slots opens Lodestar's breakdown. Open on Professions still opens the profession tabs.
 
