@@ -8,7 +8,7 @@ Lodestar is a decision engine for World of Warcraft. Blizzard shows you everythi
 
 On first login it asks what you care about. Nothing is assumed. A goal that is off is hidden on purpose, so it will not silently drop recommendations you never chose to ignore.
 
-**Current release:** [v1.5.1](https://github.com/Co2Noss/Lodestar/releases/tag/v1.5.1)
+**Current release:** [v1.5.2](https://github.com/Co2Noss/Lodestar/releases/tag/v1.5.2)
 
 ## Start here
 
