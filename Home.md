@@ -50,3 +50,5 @@ Lodestar does not scrape other addons' frames. They can pin a dashboard tile wit
 - [Discord](https://discord.gg/a7hrHavcwq)
 - [Issues](https://github.com/Co2Noss/Lodestar/issues)
 - [PayPal](http://paypal.me/Co2Noss)
+- [Ko-fi](https://ko-fi.com/co2noss)
+- [GitHub Sponsors](https://github.com/sponsors/Co2Noss)
