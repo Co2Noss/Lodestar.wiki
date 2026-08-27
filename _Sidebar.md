@@ -11,6 +11,7 @@
 - [[Prey Hunts]]
 - [[PvP]]
 - [[Housing]]
+- [[Battle Pets]]
 - [[Professions]]
 - [[Mounts]]
 - [[Reputation]]

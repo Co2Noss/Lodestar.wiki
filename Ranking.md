@@ -1,6 +1,6 @@
 # Ranking
 
-Recommendations are scored against the goals you chose on first login, which [[Settings]] can change at any time, then grouped by where the work happens: Great Vault, Professions, Mounts, Reputation, Solo content, Questing, PvP, Housing.
+Recommendations are scored against the goals you chose on first login, which [[Settings]] can change at any time, then grouped by where the work happens: Great Vault, Professions, Mounts, Reputation, Solo content, Questing, PvP, Housing, Battle Pets.
 
 Only categories with work appear as tabs. The last tab on each page is remembered.
 
@@ -18,6 +18,7 @@ Missing them costs something this week:
 - Weekly Conquest
 - Neighborhood initiatives
 - Housing weeklies already in the log (Housewarming and the like)
+- Weekly pet battle quests already in the log
 
 Important quests in the log (including Prey and Voidcore unlocks) rank with the campaign.
 
@@ -26,6 +27,7 @@ Important quests in the log (including Prey and Voidcore unlocks) rank with the 
 - Gathering
 - Unfinished secondary professions
 - Claiming a house the client has not recorded yet
+- Unlocking battle pets while the journal or team slots are locked
 
 ## Low
 
@@ -38,6 +40,7 @@ They wait:
 - Unfinished reputations
 - Gold farms
 - An empty quest log asking you to check the map
+- An empty battle pet team
 
 ## What it will not do
 

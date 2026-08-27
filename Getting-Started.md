@@ -31,6 +31,7 @@ Pick anything that applies:
 - Housing
 - Professions
 - Mounts
+- Battle Pets
 - Reputation
 - Questing
 - Gold making

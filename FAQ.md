@@ -12,6 +12,10 @@ Turn the PvP goal on. Weekly Conquest ranks only while the client still reports 
 
 Turn the Housing goal on. A missing house ranks at the expansion cap when the client reports none. Neighborhood initiatives rank only while contribution is still unfinished. Housing weeklies rank only when they are already in the log. Lodestar does not invent a housing circuit. See [[Housing]].
 
+## Why is Battle Pets quiet?
+
+Turn the Battle Pets goal on. Locked slots rank while the client says the journal or team is locked. An empty team ranks once you already own a pet. Pet battle quests rank only when they are already in the log. Lodestar does not invent a catching list. See [[Battle Pets]].
+
 ## Why is gold quiet?
 
 Prices come from TradeSkillMaster, Auctionator, or RECrystallize. Lodestar does not invent an auction house. If none of those is loaded, or the source you picked in Settings → Optional Addons is not, gold stays off the plan. See [[Gold Making]].
