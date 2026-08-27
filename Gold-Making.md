@@ -1,6 +1,6 @@
 # Gold Making
 
-The Gold making goal ranks gathering you have trained, cloth from humanoids, and a few pet farms that never expire.
+The Gold making goal ranks gathering you have trained, cloth from humanoids, and a few pet farms that never expire. Those farms follow the expansion focus in Settings → Goals: this expansion by default, All expansions, or a single older one.
 
 Herbalism, Mining and Skinning each get Midnight and Khaz Algar loops. Tailors get Midnight and Khaz Algar cloth; anyone can farm older cloth such as Frostweave and Netherweave.
 

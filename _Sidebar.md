@@ -21,6 +21,7 @@
 - [[Dashboard]]
 - [[Compact Mode]]
 - [[Settings]]
+- [[Changelog]]
 - [[Help]]
 - [[Waypoints]]
 - [[Commands]]

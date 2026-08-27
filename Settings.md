@@ -1,14 +1,13 @@
 # Settings
 
-Settings is split into tabs so each group is a click rather than a scroll. The last tab you were on is remembered. [[FAQ]] and [[Help]] sit under Settings in the left menu as their own pages.
+Settings is split into tabs so each group is a click rather than a scroll. The last tab you were on is remembered. [[Changelog]], [[FAQ]], and [[Help]] sit under Settings in the left menu as their own pages.
 
-- **Goals** — turn goals on or off.
+- **Goals** — turn goals on or off. An expansion focus sits on that tab: this expansion (default), All expansions, or a single older one. See [[Professions]] and [[Gold Making]].
 - **Optional Addons** — pick a gold price source, choose Auto / TomTom / the client's map pin for [[Waypoints]], see whether HandyNotes has a notes pack, and which addons Lodestar detected as loaded (green) or not loaded (grey).
 - **Reputation** — expansions, categories, and individual factions. See [[Reputation]].
 - **Appearance** — theme, colours, and whether the minimap button stays on the minimap. See below.
 - **Compact** — [[Compact Mode]] toggles, not the colour picker.
 - **Layout** — window size and position, not goals.
-- **Changelog** — the last five versions.
 
 ## Themes
 

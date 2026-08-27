@@ -12,6 +12,7 @@ Professions live on [[Dashboard]]. Great Vault opens from Dashboard. [[Compact M
 - **Ignored Tasks** / **Completed Tasks** — restore cards you hid or marked done.
 - **Warband** — every character Lodestar has seen, with vault and knowledge status. When more than one character is saved, Track on an alt leaves it out of totals and warband gold without forgetting the snapshot.
 - **Settings** — Goals, Reputation, Appearance, Compact, and Layout. See [[Settings]].
+- **Changelog** — the last five versions. See [[Changelog]].
 - **FAQ** — why something is missing, and what Lodestar is not. The same answers live in the addon. See [[FAQ]].
 - **Help** — commands, debug isolation, and copy-to-clipboard links to Discord and GitHub. See [[Help]].
 

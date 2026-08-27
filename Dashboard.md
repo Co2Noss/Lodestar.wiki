@@ -35,7 +35,7 @@ icons. Click Done editing to see the data again. Built-in tiles:
 - **Housing** — house name, neighborhood, level, and favor the client reports, with a bar toward the next house level. **Dashboard** opens the client's Housing Dashboard; click again to close it. **Teleport** uses `C_Housing.TeleportHome` when a house GUID exists (from the click, not through `pcall`). Edit mode toggles those buttons.
 - **Battle Pets** — unique pets and your battle team from `C_PetJournal`. Click the tile to open the pet journal; click again to close it. Click a slotted pet to summon it. Edit mode toggles Count, Team, and Summoned. Lodestar does not invent a Midnight pet catalog.
 - **Calendar** — this week and next from `C_Calendar`, including holidays, guild events, and invites. Click opens the client's calendar; click again closes it. Edit mode toggles each week.
-- **Guild** — guild name and who is online, with the emblem centered underneath. Click opens Communities; click again closes it. Edit mode toggles the emblem.
+- **Guild** — guild name, your rank from `GetGuildInfo`, and who is online, with the emblem centered underneath. Click opens Communities; click again closes it. Edit mode toggles Rank and Emblem.
 - **Delver's Journey** / **Preyhunter's Journey** — this season's rank from the client, with a bar toward the next rank. Click opens the Adventure Guide Journeys tab; click again closes it. Edit mode toggles the progress bar.
 
 Tiles fill the chrome they sit in. Hover a tile for a tooltip. Mythic+ uses your player tooltip (`RaiderIO.ShowProfile` or `SetUnit("player")`) and refreshes when you hold shift.

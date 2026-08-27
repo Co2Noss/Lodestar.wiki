@@ -54,9 +54,17 @@ That is the default. Drag slides it around the edge. Settings → Appearance →
 
 There is no time-budget slider. Lodestar ranks everything that matches your goals instead of hiding whatever does not fit a session length. Ignore a card if you do not want to see it. See [[Ranking]].
 
+## Why am I only seeing this expansion?
+
+Professions and gold farms default to this expansion. Settings → Goals has an expansion focus: this expansion, All expansions, or a single older one. All expansions still tracks weeklies and treasures; leftover points on a finished tree stay off Today. Reputation starts on this expansion; Settings → Reputation can rank older factions. See [[Professions]] and [[Reputation]].
+
 ## Why are old knowledge points on the Dashboard?
 
-They should not be. Dashboard and Warband unspent knowledge only count the current expansion. See [[Professions]].
+They should not be. Dashboard and Warband unspent knowledge only count the current expansion, and only points that still fit in a specialization tree. Spare points after the trees are full stay off those totals. See [[Professions]].
+
+## Why doesn't Lodestar tell me to spend leftover knowledge?
+
+Once every specialization rank is bought, those points have nowhere to go. Tracking All expansions still shows weeklies and treasures. The profession page still shows the spare count. Today stays quiet instead of ranking a spend that cannot happen. See [[Professions]].
 
 ## What Lodestar is not
 
