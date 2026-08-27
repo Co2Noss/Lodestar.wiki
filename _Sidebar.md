@@ -21,6 +21,7 @@
 - [[Dashboard]]
 - [[Compact Mode]]
 - [[Settings]]
+- [[Help]]
 - [[Waypoints]]
 - [[Commands]]
 - [[Optional Addons]]

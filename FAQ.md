@@ -1,8 +1,14 @@
 # FAQ
 
+The same answers live in the addon: left menu → **FAQ**, under Settings.
+
 ## Why did nothing rank?
 
 Every goal starts off. Pick at least one on the welcome page or in Settings → Goals. A goal that is off is hidden on purpose. See [[Getting Started]].
+
+## How do I open Lodestar?
+
+`/ls` or `/lodestar` opens and closes the window. Left-click the minimap button for the full window; right-click for compact mode. Escape closes the main window. See [[Commands]] and [[Help]].
 
 ## Why is PvP quiet?
 
@@ -39,6 +45,10 @@ They live under [[Dashboard]]. Progress is the tracked list, not the vault.
 ## Why is compact empty?
 
 It only lists activities you tracked. Track from Details. See [[Compact Mode]].
+
+## Why is the minimap button locked to the minimap?
+
+That is the default. Drag slides it around the edge. Settings → Appearance → **Lock to the minimap** turns that off so the button can sit anywhere.
 
 ## Can I hide work I do not have time for?
 

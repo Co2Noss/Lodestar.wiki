@@ -1,11 +1,11 @@
 # Settings
 
-Settings is split into tabs so each group is a click rather than a scroll. The last tab you were on is remembered.
+Settings is split into tabs so each group is a click rather than a scroll. The last tab you were on is remembered. [[FAQ]] and [[Help]] sit under Settings in the left menu as their own pages.
 
 - **Goals** — turn goals on or off.
 - **Optional Addons** — pick a gold price source, choose Auto / TomTom / the client's map pin for [[Waypoints]], see whether HandyNotes has a notes pack, and which addons Lodestar detected as loaded (green) or not loaded (grey).
 - **Reputation** — expansions, categories, and individual factions. See [[Reputation]].
-- **Appearance** — theme and colours. See below.
+- **Appearance** — theme, colours, and whether the minimap button stays on the minimap. See below.
 - **Compact** — [[Compact Mode]] toggles, not the colour picker.
 - **Layout** — window size and position, not goals.
 - **Changelog** — the last five versions.
@@ -25,6 +25,10 @@ Settings is split into tabs so each group is a click rather than a scroll. The l
 Settings → Appearance lists every colour the interface uses — accent, text, background, panels, cards, borders, warnings, and muted text. Clicking one opens Blizzard's colour picker.
 
 Your choices override whatever the theme resolved to, including ElvUI's live media, and survive switching themes. Rows you have changed are marked. "Reset colors to the theme" drops all of them at once. Colours you have not touched keep following the active theme.
+
+## Minimap button
+
+Locked to the minimap by default: drag slides it around the edge. Settings → Appearance → **Lock to the minimap** turns that off so the button can sit anywhere.
 
 ## Window
 

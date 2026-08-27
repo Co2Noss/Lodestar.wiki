@@ -8,7 +8,7 @@ Lodestar is a decision engine for World of Warcraft. Blizzard shows you everythi
 
 On first login it asks what you care about. Nothing is assumed. A goal that is off is hidden on purpose, so it will not silently drop recommendations you never chose to ignore.
 
-**Current release:** [v1.5.31](https://github.com/Co2Noss/Lodestar/releases/tag/v1.5.31)
+**Current release:** [v1.5.4](https://github.com/Co2Noss/Lodestar/releases/tag/v1.5.4)
 
 ## Start here
 
@@ -16,7 +16,8 @@ On first login it asks what you care about. Nothing is assumed. A goal that is o
 - [[Workspaces]] — the left menu
 - [[Dashboard]] — widgets you pick, drag, and resize
 - [[Ranking]] — how cards are scored and grouped
-- [[FAQ]] — why something is missing, and what Lodestar is not
+- [[FAQ]] — why something is missing, and what Lodestar is not. The same answers live in the addon under FAQ in the left menu.
+- [[Help]] — commands, debug isolation, and Discord / GitHub support. The same page lives in the addon under Help.
 
 ## The plan
 
@@ -33,8 +34,9 @@ On first login it asks what you care about. Nothing is assumed. A goal that is o
 
 - [[Compact Mode]] — tracked work in a small always-on frame
 - [[Settings]] — goals, optional addons, looks, compact, layout
+- [[Help]] — commands, debug, Discord and GitHub
 - [[Waypoints]] — TomTom or the client's map pin
-- [[Commands]] — `/ls`, debug, reset
+- [[Commands]] — `/ls`, `/lodestar`, debug, reset
 
 ## For other addons
 

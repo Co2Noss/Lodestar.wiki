@@ -6,7 +6,7 @@
 2. Extract it into `World of Warcraft\_retail_\Interface\AddOns` so you have `AddOns\Lodestar\Lodestar.toc`.
 3. Restart the client or `/reload`.
 
-Left-click the minimap button for the full window. Right-click for [[Compact Mode]]. `/ls` also opens and closes the window.
+Left-click the minimap button for the full window. Right-click for [[Compact Mode]]. `/ls` or `/lodestar` also opens and closes the window.
 
 Lodestar works on its own. [[Optional Addons]] unlock extra behaviour if they are loaded. Without them, those parts stay quiet instead of guessing.
 
